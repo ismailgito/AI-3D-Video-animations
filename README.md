@@ -221,7 +221,7 @@ and save it to scripts/ep1.md. Target ~20 seconds (5-7 shots), respect 9:16 safe
 front-load motion in the first 0.5s of each shot, and use logos from Logos/ where relevant.
 ```
 
-### 3. Build the Shared Character Rig (`shots/`)
+### 3. Build the Shared Character Rig (`shots/`) (OPTIONAL)
 
 ```text
 Read AGENTS.md, styles/sample-video.md, and .agents/skills/threejs-materials/SKILL.md.
