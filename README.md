@@ -262,3 +262,14 @@ Produce Episode 1 ("<TOPIC OR HOOK>") end-to-end:
    styles/sample-video.md, and render + concatenate output/ep1/final.mp4 via ffmpeg.
 ```
 
+---
+
+## Alternatives
+
+Prefer a ready-made option over building scenes with a coding agent? Check out:
+
+| Alternative | Link | Best for |
+|---|---|---|
+| **Nafay3D** | [nafay3d.com](https://nafay3d.com) | Ready-made 3D visuals and styles, no pipeline setup |
+
+> This repo is for fully custom, deterministic, agent-built `1080×1920` Three.js shorts. Use the alternative above for quicker, template-style results.
